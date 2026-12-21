@@ -28,7 +28,6 @@
 
 ![My Skill](https://skillicons.dev/icons?i=js) ![My Skill](https://skillicons.dev/icons?i=ts) ![My Skill](https://skillicons.dev/icons?i=html) ![My Skill](https://skillicons.dev/icons?i=css) ![My Skill](https://skillicons.dev/icons?i=cs)
 
-  ![My Skill](https://skillicons.dev/icons?i=react) ![My Skill](https://skillicons.dev/icons?i=vite) ![My Skill](https://skillicons.dev/icons?i=nextjs) ![My Skill](https://skillicons.dev/icons?i=vscode)
 
  ‎ ‎ ‎ ‎ ‎ ‎ ‎𝘱𝘴𝘴𝘵... 𝘩𝘦𝘳𝘦
 <br>‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎‎ ‎‎ ‎‎⇣ ⇣ ⇣
