@@ -9,88 +9,68 @@
   <a href="https://xhya.win">
     <img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge"/>
   </a>
-    
   <a href="https://linkedin.com/in/tiagolaurenzi">
     <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin"/>
   </a>
-  
   <a href="https://soundcloud.com/bonndubz">
     <img src="https://img.shields.io/badge/SOUNDCLOUD-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white"/>
   </a>
 </p>
 
----
+## ୨ৎ Selected Projects
 
-## Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
+<img align="left" src="https://github.com/user-attachments/assets/a54a0cf1-2a86-4d2a-acc6-3e82059a416e" width="125" />
 
 ### NEX
 
-Business management platform designed to centralize
-operations, finances, inventory and workforce management.
+**Business management, simplified.**  
+Operations, finances, inventory and workforce management.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-292D36?style=flat-square)
+![Supabase](https://img.shields.io/badge/Supabase-292D36?style=flat-square)
 
-[Visit project](https://nex.xhya.win)
+[![Visit Website](https://img.shields.io/badge/VISIT_WEBSITE-7855C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nex.xhya.win)
 
-</td>
-<td width="50%" valign="top">
+<br clear="all" />
 
-### QSENSE
+---
 
-Industrial refrigeration monitoring platform with
-remote telemetry, equipment monitoring and alerts.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
-
-[Visit project](https://qsense.xhya.win)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<img align="left" src="https://github.com/user-attachments/assets/40785d2c-a824-4f3c-9edf-5b985bf586e9" width="125" />
 
 ### Roadmap
 
-Safety-focused GPS navigation with community alerts,
-speed cameras and dangerous area avoidance.
+**A safer way to get there.**  
+GPS navigation, community alerts and dangerous area avoidance.
 
-![Maps](https://img.shields.io/badge/Geospatial-2563EB?style=flat-square)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F48120?style=flat-square)
+![Geospatial](https://img.shields.io/badge/Geospatial-292D36?style=flat-square)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-292D36?style=flat-square)
 
-[Visit project](https://roadmap.xhya.win)
+[![Visit Website](https://img.shields.io/badge/VISIT_WEBSITE-7855C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://roadmap.xhya.win)
 
-</td>
-<td width="50%" valign="top">
+<br clear="all" />
+
+---
+
+<img align="left" src="https://github.com/user-attachments/assets/e0a73641-2059-439b-bba9-10457d003403" width="125" />
 
 ### NotiRules
 
-Native Android application for notification automation,
-custom sounds and intelligent filtering rules.
+**Your notifications. Your sounds. Your rules.**  
+Native Android notification automation and custom sounds.
 
-![Kotlin](https://img.shields.io/badge/Kotlin-8B5CF6?style=flat-square)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square)
+![Kotlin](https://img.shields.io/badge/Kotlin-292D36?style=flat-square)
+![Android](https://img.shields.io/badge/Android-292D36?style=flat-square)
 
-[View repository](https://github.com/xhyabunny/notirules)
+[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-7855C7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xhyabunny/notirules)
 
-</td>
-</tr>
-</table>
+<br clear="all" />
 
----
 
 ## Technology Stack
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=js,ts,html,css,cs,kotlin,python,react,nextjs,nodejs,supabase,postgres,cloudflare,git,github,linux&perline=8" />
 </p>
-
----
 
 ## Currently Working On
 
@@ -100,7 +80,6 @@ custom sounds and intelligent filtering rules.
 - Native Android development.
 - Cloud infrastructure and software optimization.
 
----
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/32a6021d-7fca-4587-8ca8-9d6b853a4fa8" width="120"/>
