@@ -1,33 +1,114 @@
+ <h2 align="center">Your local area bunny coder. ૮꒰ ˶• ༝ •˶꒱ა ♡</h2>
 
-<a href='https://xhyabunny.org'>
-    <img src='https://github.com/xhyabunny/xhyabunny/assets/106491722/670aaa3d-2ef7-4427-b8a0-d032b3ad8756'/>
-</a>
+<p align="center">
+  Building software that solves real-world problems.<br>
+  Developer, technology enthusiast and music producer.
+</p>
 
-<br>
-<a align="center" href="https://github.com/xhyabunny">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=100&size=17&letterSpacing=0.2px&pause=1000&color=ACDCF7&multiline=true&width=614&height=71&lines=Your+local+area+bunny+coder.+%E0%AB%AE%EA%92%B0+%CB%B6%E2%80%A2+%E0%BC%9D+%E2%80%A2%CB%B6%EA%92%B1%E1%83%90;I+am+the+guy+who+made+that+cool+tool+you+use+daily.+%F0%9F%A7%AA;Make+sure+to+check+all+my+other+socials%2C%2C%2C+%F0%9F%A5%9E" alt="Typing SVG" />
-</a>
-<br>
-<div>
-<a href="https://xhya.win">
-    <img src="https://img.shields.io/badge/Website-xhya.win-lightgreen?style=flat-square">
-</a>  
+<p align="center">
+  <a href="https://xhya.win">
+    <img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge"/>
+  </a>
+    
+  <a href="https://linkedin.com/in/tiagolaurenzi">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin"/>
+  </a>
+  
+  <a href="https://soundcloud.com/bonndubz">
+    <img src="https://img.shields.io/badge/SOUNDCLOUD-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white"/>
+  </a>
+</p>
 
-<a href="https://github.com/xhyabunny">
-    <img src="https://komarev.com/ghpvc/?username=xhyabunny&label=Visitors&color=orange&style=flat-square" alt="googoldkhan" />
-</a>
+---
 
-<a href="mailto:xhyabunny@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-red?style=flat-square&logo=gmail&logoColor=white">
-</a>
-<a href="https://wakatime.com/@018bd7ec-0816-43d0-b101-104fc7a7ab9e">
-    <img src="https://wakatime.com/badge/user/018bd7ec-0816-43d0-b101-104fc7a7ab9e.svg"/>
-</a>
-</div>
-<br>
+## Featured Projects
 
-![My Skill](https://skillicons.dev/icons?i=js) ![My Skill](https://skillicons.dev/icons?i=ts) ![My Skill](https://skillicons.dev/icons?i=html) ![My Skill](https://skillicons.dev/icons?i=css) ![My Skill](https://skillicons.dev/icons?i=cs)
+<table>
+<tr>
+<td width="50%" valign="top">
 
+### NEX
+
+Business management platform designed to centralize
+operations, finances, inventory and workforce management.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square)
+
+[Visit project](https://nex.xhya.win)
+
+</td>
+<td width="50%" valign="top">
+
+### QSENSE
+
+Industrial refrigeration monitoring platform with
+remote telemetry, equipment monitoring and alerts.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
+
+[Visit project](https://qsense.xhya.win)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Roadmap
+
+Safety-focused GPS navigation with community alerts,
+speed cameras and dangerous area avoidance.
+
+![Maps](https://img.shields.io/badge/Geospatial-2563EB?style=flat-square)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F48120?style=flat-square)
+
+[Visit project](https://roadmap.xhya.win)
+
+</td>
+<td width="50%" valign="top">
+
+### NotiRules
+
+Native Android application for notification automation,
+custom sounds and intelligent filtering rules.
+
+![Kotlin](https://img.shields.io/badge/Kotlin-8B5CF6?style=flat-square)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square)
+
+[View repository](https://github.com/xhyabunny/notirules)
+
+</td>
+</tr>
+</table>
+
+---
+
+## Technology Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,cs,kotlin,python,react,nextjs,nodejs,supabase,postgres,cloudflare,git,github,linux&perline=8" />
+</p>
+
+---
+
+## Currently Working On
+
+- Business management and automation systems.
+- Industrial monitoring and telemetry.
+- Geospatial applications and navigation.
+- Native Android development.
+- Cloud infrastructure and software optimization.
+
+---
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/32a6021d-7fca-4587-8ca8-9d6b853a4fa8" width="120"/>
+  <br>
+  <sub>Made with love, caffeine and Cinnamoroll ♡</sub>
+  <br>
+  <sub>Also known as bonndubz.</sub>
+</p>
 
  ‎ ‎ ‎ ‎ ‎ ‎ ‎𝘱𝘴𝘴𝘵... 𝘩𝘦𝘳𝘦
 <br>‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎‎ ‎‎ ‎‎⇣ ⇣ ⇣
