@@ -31,8 +31,6 @@ Operations, finances, inventory and workforce management.
 
 [![Visit Website](https://img.shields.io/badge/VISIT_WEBSITE-7855C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nex.xhya.win)
 
-<br clear="all" />
-
 ---
 
 <img align="left" src="https://github.com/user-attachments/assets/40785d2c-a824-4f3c-9edf-5b985bf586e9" width="125" />
@@ -46,8 +44,6 @@ GPS navigation, community alerts and dangerous area avoidance.
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-292D36?style=flat-square)
 
 [![Visit Website](https://img.shields.io/badge/VISIT_WEBSITE-7855C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://roadmap.xhya.win)
-
-<br clear="all" />
 
 ---
 
