@@ -1,4 +1,4 @@
-<h3 align="center">Your local area bunny coder. ૮꒰ ˶• ༝ •˶꒱ა ♡</h3>
+<h3 align="center">Tiago Laurenzi</h3>
 
 <p align="center">
   Building software that solves real-world problems.<br>
