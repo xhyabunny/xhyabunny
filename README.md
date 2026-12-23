@@ -12,9 +12,6 @@
   <a href="https://linkedin.com/in/tiagolaurenzi">
     <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
-  <a href="https://soundcloud.com/bonndubz">
-    <img src="https://img.shields.io/badge/SOUNDCLOUD-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white"/>
-  </a>
 </p>
 
 <br>
